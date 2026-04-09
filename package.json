@@ -1,0 +1,16 @@
+{
+  "name": "vidhu-portfolio",
+  "version": "1.0.0",
+  "description": "Vidhu's Portfolio",
+  "type": "module",
+  "scripts": {
+    "build": "echo 'Static site - no build needed'",
+    "serve": "npx serve ."
+  },
+  "keywords": [],
+  "author": "Vidhu Chaudhary",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
